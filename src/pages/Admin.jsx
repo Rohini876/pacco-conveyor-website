@@ -23,16 +23,31 @@ function Admin() {
     else alert('Incorrect Password!')
   }
 
-  const toggleStatus = async (id, current) => {
-    await updateDoc(doc(db, 'enquiries', id), {
-      status: current === 'New' ? 'Contacted' : 'New'
-    })
+  const updateStatus = async (id, newStatus) => {
+    await updateDoc(doc(db, 'enquiries', id), { status: newStatus })
   }
 
   const handleDelete = async (id) => {
     if (window.confirm('Delete this enquiry?')) {
       await deleteDoc(doc(db, 'enquiries', id))
     }
+  }
+
+  const getWhatsAppLink = (item) => {
+    const cleanPhone = item.phone.replace(/[^0-9]/g, '')
+    const phoneWithCode = cleanPhone.length === 10 ? `91${cleanPhone}` : cleanPhone
+    const text = encodeURIComponent(
+      `Hello ${item.name}, thank you for contacting Conveyor Automation – A Unit of PACCO regarding your enquiry for *${item.product}*. Our engineering team would like to discuss your requirements.`
+    )
+    return `https://wa.me{phoneWithCode}?text=${text}`
+  }
+
+  const getMailLink = (item) => {
+    const subject = encodeURIComponent(`Quotation / Enquiry Response: ${item.product} – PACCO Automation`)
+    const body = encodeURIComponent(
+      `Dear ${item.name},\n\nThank you for reaching out to Conveyor Automation – A Unit of PACCO regarding ${item.product}.\n\nWe have reviewed your details:\n"${item.message}"\n\nPlease let us know a convenient time to discuss specifications and share our quotation.\n\nBest Regards,\nConveyor Automation – A Unit of PACCO\nCoimbatore | Chennai\n+91 98433 13306`
+    )
+    return `mailto:${item.email}?subject=${subject}&body=${body}`
   }
 
   return (
@@ -60,23 +75,46 @@ function Admin() {
             {enquiries.length === 0 ? (
               <p>No enquiries received yet.</p>
             ) : (
-              <div style={{ display: 'grid', gap: '16px' }}>
+              <div style={{ display: 'grid', gap: '18px' }}>
                 {enquiries.map((item) => (
-                  <div key={item.id} style={{ background: '#fff', padding: '22px', borderRadius: '8px', border: '1px solid #dfd9ce', borderLeft: '4px solid #b66a32' }}>
+                  <div key={item.id} style={{ background: '#fff', padding: '24px', borderRadius: '8px', border: '1px solid #dfd9ce', borderLeft: '4px solid #b66a32' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '10px', marginBottom: '10px' }}>
                       <h3>{item.name} {item.company && `(${item.company})`}</h3>
-                      <span style={{ background: item.status === 'New' ? '#fdecea' : '#e7f6ec', color: item.status === 'New' ? '#a6261c' : '#1e6b38', padding: '4px 12px', borderRadius: '20px', fontSize: '13px', fontWeight: '700' }}>
+                      <span style={{
+                        background: item.status === 'New' ? '#fdecea' : item.status === 'Quoted' ? '#fff4e5' : '#e7f6ec',
+                        color: item.status === 'New' ? '#a6261c' : item.status === 'Quoted' ? '#b66a32' : '#1e6b38',
+                        padding: '4px 12px', borderRadius: '20px', fontSize: '13px', fontWeight: '700'
+                      }}>
                         {item.status}
                       </span>
                     </div>
+
                     <p><strong>Product:</strong> {item.product} | <strong>Type:</strong> {item.customerType}</p>
                     <p><strong>Phone:</strong> {item.phone} | <strong>Email:</strong> {item.email || 'N/A'}</p>
                     <p style={{ margin: '10px 0', color: '#444' }}><strong>Details:</strong> {item.message}</p>
-                    <div style={{ display: 'flex', gap: '10px', marginTop: '12px' }}>
-                      <button onClick={() => toggleStatus(item.id, item.status)} style={{ padding: '7px 14px', background: '#292929', color: '#fff', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
-                        Mark as {item.status === 'New' ? 'Contacted' : 'New'}
-                      </button>
-                      <button onClick={() => handleDelete(item.id)} style={{ padding: '7px 14px', background: '#c0392b', color: '#fff', border: 'none', borderRadius: '4px', cursor: 'pointer' }}>
+
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginTop: '14px' }}>
+                      <a href={getWhatsAppLink(item)} target="_blank" rel="noreferrer" style={{ padding: '8px 14px', background: '#25D366', color: '#fff', borderRadius: '4px', textDecoration: 'none', fontSize: '14px', fontWeight: '600' }}>
+                        Reply on WhatsApp
+                      </a>
+
+                      {item.email && (
+                        <a href={getMailLink(item)} style={{ padding: '8px 14px', background: '#b66a32', color: '#fff', borderRadius: '4px', textDecoration: 'none', fontSize: '14px', fontWeight: '600' }}>
+                          Reply via Email
+                        </a>
+                      )}
+
+                      <select
+                        value={item.status}
+                        onChange={(e) => updateStatus(item.id, e.target.value)}
+                        style={{ padding: '7px 10px', borderRadius: '4px', border: '1px solid #ccc', fontSize: '14px' }}
+                      >
+                        <option value="New">Status: New</option>
+                        <option value="Quoted">Status: Quoted</option>
+                        <option value="Closed">Status: Closed</option>
+                      </select>
+
+                      <button onClick={() => handleDelete(item.id)} style={{ padding: '8px 14px', background: '#c0392b', color: '#fff', border: 'none', borderRadius: '4px', cursor: 'pointer', fontSize: '14px' }}>
                         Delete
                       </button>
                     </div>

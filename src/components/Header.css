@@ -1,3 +1,101 @@
+
+/* MAIN HEADER WRAPPER */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+
+/* LIGHT SOCIAL TOP BAR */
+
+.header-topbar {
+  min-height: 42px;
+  padding: 6px 6%;
+  background: #F4F1EB;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #EAE3D8;
+  box-sizing: border-box;
+}
+
+.topbar-email {
+  color: #444444;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topbar-email span {
+  color: #E85B35;
+  font-size: 17px;
+}
+
+.topbar-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 29px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.facebook {
+  background: #1877F2;
+}
+
+.instagram {
+  background: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF);
+  font-size: 20px;
+}
+
+.youtube {
+  background: #FF0033;
+  font-size: 13px;
+}
+
+.social-icon:hover {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.topbar-divider {
+  height: 20px;
+  width: 1px;
+  background: #D5CABC;
+}
+
+.topbar-contact {
+  color: #444444;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.topbar-contact:hover {
+  color: #E85B35;
+}
+
+
+/* MAIN NAVIGATION */
+
 .header {
   display: flex;
   align-items: center;
@@ -5,9 +103,6 @@
   padding: 14px 6%;
   background: #ffffff;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
   width: 100%;
   box-sizing: border-box;
 }
@@ -143,7 +238,10 @@
   cursor: pointer;
 }
 
+/* RESPONSIVE */
+
 @media (max-width: 1024px) {
+
   .menu-toggle {
     display: block;
   }
@@ -185,6 +283,64 @@
   }
 
   .quote-btn {
+    display: none;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .header-topbar {
+    padding: 7px 4%;
+    min-height: 34px;
+  }
+
+  .topbar-email {
+    font-size: 10px;
+  }
+
+  .topbar-socials {
+    gap: 7px;
+  }
+
+  .social-icon {
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+  }
+
+  .topbar-contact,
+  .topbar-divider {
+    display: none;
+  }
+
+  .header {
+    padding: 12px 4%;
+  }
+
+  .logo img {
+    height: 36px;
+  }
+
+  .logo-slogan {
+    font-size: 10px;
+    padding-left: 8px;
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 360px) {
+  .topbar-email {
+    font-size: 9px;
+    gap: 4px;
+  }
+
+  .topbar-socials {
+    gap: 4px;
+  }
+
+  .logo-slogan {
     display: none;
   }
 }
