@@ -39,7 +39,7 @@ function Header() {
           </a>
 
           <a
-            href="https://www.instagram.com/paccoautomation/"
+            href="https://www.instagram.com/paccoautomation?fqnt=bzhkMDF5em5hcTcz"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
@@ -55,7 +55,7 @@ function Header() {
             aria-label="YouTube"
             className="social-icon youtube"
           >
-            ▶
+          ▶ 
           </a>
 
           <span className="topbar-divider"></span>
@@ -133,7 +133,8 @@ function Header() {
           </Link>
 
           <Link to="/gallery" onClick={closeAll}>Gallery</Link>
-          <Link to="/contact" onClick={closeAll}>Contact</Link>
+<Link to="/schemes" onClick={closeAll}>Schemes</Link>
+<Link to="/contact" onClick={closeAll}>Contact</Link>
 
         </nav>
 

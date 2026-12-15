@@ -3,7 +3,7 @@ export const productsData = [
     id: '01',
     name: 'Belt Conveyor',
     slug: 'belt-conveyor',
-    image: '/images/belt-conveyor.jpg',
+    image: '/images/belt-conveyor.png',
     shortDesc: 'Smooth and continuous horizontal or inclined movement for industrial goods and packaging lines.',
     overview: 'Our Belt Conveyors are engineered for quiet, continuous, and reliable material transfer across manufacturing, packaging, and warehouse facilities. Built with heavy-duty MS or SS frames and industrial-grade PVC/PU/Rubber belts.',
     features: [
@@ -66,7 +66,7 @@ export const productsData = [
     id: '04',
     name: 'Slat / Chain Conveyor',
     slug: 'slat-chain-conveyor',
-    image: '/images/slat-chain-conveyor.jpg',
+    image: '/images/slat-chain.png',
     shortDesc: 'Heavy-duty steel or polymer slats and chains built for rugged, high-load industrial operations.',
     overview: 'Slat and Chain Conveyors are built to withstand extreme loads, sharp-edged components, oily environments, and high temperatures where standard belts cannot perform.',
     features: [
@@ -171,7 +171,7 @@ export const productsData = [
     id: '09',
     name: 'Assembly Line Conveyor',
     slug: 'assembly-line-conveyor',
-    image: '/images/assemblyline.jpg',
+    image: '/images/assembly-line.png',
     shortDesc: 'Synchronized workstation conveyors engineered to streamline multi-stage manufacturing.',
     overview: 'Our Assembly Line Conveyors integrate worktables, overhead lighting, pneumatic tool rails, and power sockets into a single lean production line—boosting worker output and quality.',
     features: [

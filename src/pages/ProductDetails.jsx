@@ -74,6 +74,8 @@ function ProductDetails() {
             </table>
           </div>
         </section>
+        
+
       </main>
     </>
   )

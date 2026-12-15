@@ -37,7 +37,7 @@ function Footer() {
             Chinnavedampatti, Coimbatore - 641049.</p>
 
           <p>Phone: 9361877345</p>
-          <p>Email: sales@interopactec.com</p>
+          <p>Email: paccoautomation@gmail.com</p>
           <p>Website: www.interopactec.com</p>
         </div>
 
