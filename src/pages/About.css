@@ -1,0 +1,272 @@
+.about-page {
+  width: 100%;
+  background: #ffffff;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #b66a32;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+/* Top Banner */
+.about-banner {
+  background-color: #242424;
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 85px 6%;
+}
+
+.about-banner-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-breadcrumb {
+  font-size: 14px;
+  color: #cccccc;
+  margin-bottom: 14px;
+}
+
+.about-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.about-breadcrumb a:hover {
+  color: #b66a32;
+}
+
+.about-banner h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.about-banner p {
+  font-size: 17px;
+  color: #e0e0e0;
+}
+
+/* Welcome & Building Photo Section */
+.about-story-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 6%;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-story-text h2 {
+  font-size: 36px;
+  line-height: 1.25;
+  color: #292929;
+  margin-bottom: 22px;
+}
+
+.about-story-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555555;
+  margin-bottom: 18px;
+}
+
+.about-story-image {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Vision & Mission */
+.vision-mission-section {
+  background: #f8f6f2;
+  padding: 65px 6%;
+}
+
+.vm-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.vm-card {
+  background: #ffffff;
+  padding: 36px;
+  border-radius: 8px;
+  border-left: 4px solid #b66a32;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.vm-card h3 {
+  font-size: 22px;
+  color: #b66a32;
+  margin-bottom: 12px;
+}
+
+.vm-card p {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #555555;
+}
+
+/* Core Values */
+.core-values-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 6%;
+  text-align: center;
+}
+
+.values-heading h2 {
+  font-size: 36px;
+  color: #292929;
+  margin-bottom: 12px;
+}
+
+.values-heading p {
+  font-size: 16px;
+  color: #666666;
+  margin-bottom: 45px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.value-card {
+  background: #f9f9f9;
+  border: 1px solid #ececec;
+  border-radius: 8px;
+  padding: 32px 22px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
+}
+
+.value-icon {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.value-card h3 {
+  font-size: 18px;
+  color: #292929;
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #666666;
+}
+
+/* Partner CTA Banner */
+.about-cta-banner {
+  background: #242424;
+  color: #ffffff;
+  padding: 55px 6%;
+}
+
+.about-cta-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.about-cta-inner h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.about-cta-inner p {
+  color: #cccccc;
+  font-size: 16px;
+}
+
+.about-cta-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.cta-orange-btn {
+  background: #b66a32;
+  color: #ffffff;
+  padding: 13px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.cta-orange-btn:hover {
+  background: #965424;
+}
+
+.cta-outline-btn {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #ffffff;
+  padding: 13px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.cta-outline-btn:hover {
+  border-color: #b66a32;
+}
+
+@media (max-width: 950px) {
+  .about-story-grid,
+  .vm-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-banner h1,
+  .about-story-text h2 {
+    font-size: 30px;
+  }
+}
