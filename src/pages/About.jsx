@@ -70,7 +70,7 @@ function About() {
             </div>
 
             <div className="about-story-image">
-              <img src="public/images/building.jpg" alt="PACCO Automation Facility" />
+              <img src="public/images/building.png" alt="PACCO Automation Facility" />
             </div>
           </div>
         </section>

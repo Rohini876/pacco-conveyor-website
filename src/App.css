@@ -16,13 +16,13 @@
   grid-template-columns: 46% 54%;
   align-items: center;
   background:
-    linear-gradient(
-      90deg,
-      rgba(255,255,255,0.96) 0%,
-      rgba(255,255,255,0.88) 45%,
-      rgba(255,255,255,0.15) 100%
-    ),
-    url('/images/banner.png') center/cover no-repeat;
+  linear-gradient(
+    90deg,
+    rgba(255,255,255,0.96) 0%,
+    rgba(255,255,255,0.88) 45%,
+    rgba(255,255,255,0.15) 100%
+  ),
+  url('/images/hero.png') center/cover no-repeat;
   padding: 70px 7%;
   position: relative;
 }

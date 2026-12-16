@@ -24,7 +24,7 @@ export const productsData = [
     id: '02',
     name: 'Gravity Roller Conveyor',
     slug: 'gravity-roller-conveyor',
-    image: '/images/gravity-roller-conveyor.jpg',
+    image: '/images/Gravity-Roller.png',
     shortDesc: 'Non-powered, cost-effective roller tracks for effortless manual carton and box movement.',
     overview: 'Gravity Roller Conveyors use natural downward slope or manual push to move flat-bottomed cartons, totes, and trays without electricity—making them the most economical solution for packing stations and dispatch zones.',
     features: [
@@ -45,7 +45,7 @@ export const productsData = [
     id: '03',
     name: 'Powered Roller Conveyor',
     slug: 'powered-roller-conveyor',
-    image: '/images/powered-roller-conveyor.jpg',
+    image: '/images/Powered-Roller.png',
     shortDesc: 'Motorized roller systems engineered for controlled, automated transport of heavy loads.',
     overview: 'Powered Roller Conveyors provide precise, automated movement for heavy boxes, crates, and pallets. Ideal for accumulation zones, automated sorting lines, and heavy-duty assembly operations.',
     features: [
@@ -87,7 +87,7 @@ export const productsData = [
     id: '05',
     name: 'Flexible Conveyor',
     slug: 'flexible-conveyor',
-    image: '/images/flexible-conveyor.jpg',
+    image: '/images/Flexible-conveyor.png',
     shortDesc: 'Bendable, portable conveyor sections designed to adapt around tight factory floor layouts.',
     overview: 'Flexible Conveyors curve, twist, and adjust to connect multiple machines or workstations without fixed structural modifications. Mounted on lockable castor wheels for instant deployment.',
     features: [
@@ -108,7 +108,7 @@ export const productsData = [
     id: '06',
     name: 'Loading & Unloading Conveyor',
     slug: 'loading-unloading-conveyor',
-    image: '/images/loading-unloading-conveyor.jpg',
+    image: '/images/Loading-Unloading.png',
     shortDesc: 'Mobile inclined belt systems that speed up truck and container loading with minimal labor.',
     overview: 'Loading & Unloading Conveyors dramatically cut vehicle turnaround time in warehouses and dispatch bays. Hydraulic height adjustment allows easy reach into trucks and containers.',
     features: [
@@ -129,7 +129,7 @@ export const productsData = [
     id: '07',
     name: 'Telescopic Conveyor',
     slug: 'telescopic-conveyor',
-    image: '/images/telescopic-conveyor.jpg',
+    image: '/images/Telescopic.png',
     shortDesc: 'Multi-stage extendable boom conveyors built for deep dock-to-truck trailer loading.',
     overview: 'Telescopic Belt Conveyors extend directly into the full length of 20ft and 40ft containers without requiring floor supports inside the trailer—maximizing dock efficiency and worker ergonomics.',
     features: [
@@ -150,7 +150,7 @@ export const productsData = [
     id: '08',
     name: 'Checkweigher Conveyor',
     slug: 'checkweigher-conveyor',
-    image: '/images/checkweigher-conveyor.jpg',
+    image: '/images/Check-weigher.png',
     shortDesc: 'High-precision in-motion weighing conveyors for automated quality control and weight sorting.',
     overview: 'In-Motion Checkweigher Conveyors verify product weight at high line speeds and automatically reject underweight or overweight packages—ensuring 100% compliance in food, FMCG, and pharma lines.',
     features: [

@@ -1,11 +1,73 @@
+import { useState, useEffect } from 'react'
 import { useParams, Link } from 'react-router-dom'
+import { collection, query, where, getDocs } from 'firebase/firestore'
+import { db } from '../firebase'
 import Header from '../components/Header'
 import { productsData } from '../data/productsData'
 import './ProductDetails.css'
 
 function ProductDetails() {
   const { slug } = useParams()
-  const product = productsData.find((item) => item.slug === slug)
+  const staticProduct = productsData.find((item) => item.slug === slug)
+  const [firebaseProduct, setFirebaseProduct] = useState(null)
+  const [loading, setLoading] = useState(!staticProduct)
+
+  useEffect(() => {
+    if (staticProduct) return
+
+    const fetchFromFirebase = async () => {
+      try {
+        const q = query(collection(db, 'products'), where('slug', '==', slug))
+        const snap = await getDocs(q)
+        if (!snap.empty) {
+          const docData = snap.docs[0].data()
+          setFirebaseProduct({
+            id: snap.docs[0].id,
+            name: docData.name,
+            slug: docData.slug,
+            image: docData.image,
+            overview: docData.description,
+            features: docData.features || [
+              'Custom-built to match your material and layout requirements',
+              'Industrial-grade construction for reliable continuous operation',
+              'Easy integration with existing packaging and production lines'
+            ],
+            specs: docData.specs || {
+              Category: docData.category || 'Conveyor Systems',
+              Construction: 'Customised as per application',
+              'Power & Speed': 'Tailored to line requirements'
+            }
+          })
+        }
+      } catch (err) {
+        console.error(err)
+      } finally {
+        setLoading(false)
+      }
+    }
+
+    fetchFromFirebase()
+  }, [slug, staticProduct])
+
+  const product = staticProduct || firebaseProduct
+
+  // Ensure relative paths like "images/belt.jpg" become "/images/belt.jpg"
+  const getFixedImage = (imgPath) => {
+    if (!imgPath) return '/images/beltconveyor.jpg'
+    if (imgPath.startsWith('http') || imgPath.startsWith('/')) return imgPath
+    return `/${imgPath}`
+  }
+
+  if (loading) {
+    return (
+      <>
+        <Header />
+        <main className="not-found-box">
+          <p>Loading product details...</p>
+        </main>
+      </>
+    )
+  }
 
   if (!product) {
     return (
@@ -31,11 +93,11 @@ function ProductDetails() {
 
         <section className="details-top">
           <div className="details-image">
-            <img src={product.image} alt={product.name} />
+            <img src={getFixedImage(product.image)} alt={product.name} />
           </div>
 
           <div className="details-summary">
-            <span className="details-badge">CATEGORY {product.id}</span>
+            <span className="details-badge">PACCO AUTOMATION</span>
             <h1>{product.name}</h1>
             <p className="details-overview">{product.overview}</p>
 
@@ -74,8 +136,6 @@ function ProductDetails() {
             </table>
           </div>
         </section>
-        
-
       </main>
     </>
   )

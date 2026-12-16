@@ -179,3 +179,78 @@
     align-items: flex-start;
   }
 }
+
+/* DIC Contact Section */
+.dic-contact-section {
+  max-width: 1200px;
+  margin: 50px auto 75px;
+  padding: 45px 6%;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.dic-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.dic-heading span {
+  color: #b66a32;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.dic-heading h2 {
+  color: #292929;
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+.dic-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 25px;
+}
+
+.dic-contact-card {
+  background: #f9f7f3;
+  border: 1px solid #e5ded3;
+  border-left: 4px solid #b66a32;
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.dic-contact-card h3 {
+  color: #292929;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.dic-contact-card p {
+  color: #555555;
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.dic-contact-card a {
+  color: #b66a32;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dic-contact-card a:hover {
+  color: #292929;
+}
+
+@media (max-width: 768px) {
+  .dic-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dic-heading h2 {
+    font-size: 24px;
+  }
+}
+

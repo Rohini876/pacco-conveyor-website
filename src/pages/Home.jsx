@@ -42,7 +42,7 @@ function Home() {
               rgba(24, 24, 24, 0.92) 0%,
               rgba(24, 24, 24, 0.78) 60%,
               rgba(24, 24, 24, 0.65) 100%
-            ), url('/images/banner.png')`
+            ), url('/images/hero.png')`
           }}
         >
           <div className="hero-inner">
