@@ -142,9 +142,9 @@
 .dropdown-trigger {
   text-decoration: none;
   color: #292929;
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 600;
-  padding: 9px 15px;
+  padding: 9px 13px;
   border-radius: 6px;
   background: #f8f6f2;
   border: 1px solid #eae5dc;
@@ -152,8 +152,8 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  white-space: nowrap;
 }
-
 .navbar > a:hover,
 .dropdown-trigger:hover,
 .nav-dropdown:hover .dropdown-trigger {
@@ -208,10 +208,11 @@
 }
 
 .dropdown-item:hover {
-  background: #b66a32;
-  color: #ffffff;
+  background: #b66a32 !important;
+  color: #ffffff !important;
   padding-left: 15px;
 }
+
 
 .quote-btn {
   background: #292929;

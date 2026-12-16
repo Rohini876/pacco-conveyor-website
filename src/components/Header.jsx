@@ -29,16 +29,6 @@ function Header() {
         <div className="topbar-socials">
 
           <a
-            href="YOUR_FACEBOOK_URL"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-            className="social-icon facebook"
-          >
-            f
-          </a>
-
-          <a
             href="https://www.instagram.com/paccoautomation?fqnt=bzhkMDF5em5hcTcz"
             target="_blank"
             rel="noopener noreferrer"
