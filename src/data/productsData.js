@@ -192,7 +192,7 @@ export const productsData = [
     id: '10',
     name: 'Expandable Conveyor',
     slug: 'expandable-conveyor',
-    image: 'public/images/expandable-conveyor.png',
+    image: '/images/expandable-conveyor.png',
     shortDesc: 'Accordion-style retractable roller conveyors for quick warehouse dispatch and compact storage.',
     overview: 'Expandable Scissor Conveyors stretch out when needed for parcel sorting or truck loading and fold down to a fraction of their length when not in use—saving valuable warehouse floor space.',
     features: [
@@ -213,7 +213,7 @@ export const productsData = [
 id: '11',
 name: 'Printing Conveyor',
 slug: 'printing-conveyor',
-image: 'public/images/printing-conveyor.png',
+image: '/images/printing-conveyor.png',
 shortDesc: 'Stable, vibration-free belt conveyors designed for batch coding, inkjet printing, and labeling.',
 overview: 'Printing Conveyors are precision-built to feed pouches, cartons, and bottles smoothly past TIJ/CIJ inkjet printers, laser coders, and labeling heads without smudge or misalignment.',
 features: [
@@ -234,7 +234,7 @@ specs: {
 id: '12',
 name: 'Stacker Conveyor 360',
 slug: 'stacker-conveyor-360',
-image: 'public/images/stacker-conveyor.png',
+image: '/images/stacker-conveyor.png',
 shortDesc: '360-degree radial stacking conveyors for high-volume bulk material stockpiling and handling.',
 overview: 'Stacker Conveyor 360 systems feature a rotating radial undercarriage that pivots smoothly in a full arc, enabling high-capacity stockpiling, hopper feeding, and multi-bay distribution.',
 features: [
