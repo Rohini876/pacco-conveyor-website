@@ -17,7 +17,7 @@ function LeadPopup() {
     // Trigger popup after 2 minutes (120,000 ms)
     const timer = setTimeout(() => {
       setIsOpen(true)
-    }, 500)
+    }, 120000)
 
     return () => clearTimeout(timer)
   }, [])
